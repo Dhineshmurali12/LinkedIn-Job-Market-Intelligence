@@ -1,0 +1,27 @@
+
+# Raw and processed datasets
+data/raw/
+data/processed/
+
+# Temporary database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+data/PowerBi/
